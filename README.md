@@ -84,12 +84,4 @@
 
 <br>
 
-<div align="center">
-
-<a href="https://github.com/Akhouri-Systems/ATLOCK"><img src="readme/badge.svg" alt="ATLOCK - Total Security Suite" width="640"></a>
-
-</div>
-
-<br>
-
 <img src="readme/footer.svg" alt="An Akhouri Systems product" width="100%">
