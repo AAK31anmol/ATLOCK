@@ -25,10 +25,6 @@
 
 <br><br>
 
-<img src="readme/app.svg" alt="ATLOCK interface" width="100%">
-
-<br><br>
-
 <a name="why-atlock"></a>
 <img src="readme/sec01.svg" alt="Why ATLOCK" width="100%">
 
